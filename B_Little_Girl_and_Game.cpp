@@ -60,7 +60,7 @@ void solve() {
     for(char c:s) freq[c-'a']++;
     int odd=0;
     for(int x:freq) if(x%2) odd++;
-    cout<<(odd%2 ? "First" : "Second")<<"\n";
+    cout << ((odd==0 || odd%2==1) ? "First" : "Second") << "\n";
 }
 
 int32_t main(){
