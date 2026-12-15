@@ -54,13 +54,15 @@ ostream &operator<<(ostream &cout,const vector<typC> &a){
 }
 
 void solve() {
-    int n;
-    cin>>n;
-    vi w(n);
-    cin>>w;
-    int cnt100=0;
-    for(int x:w) if(x==100) cnt100++;
-    cout<<(cnt100%2==0 ? "YES" : "NO")<<"\n";
+    int n; cin >> n;
+    vi w(n); cin >> w;
+    int a = 0, b = 0;
+    for(int x : w) {
+        if(x == 100) a++;
+        else b++;
+    }
+    if(a % 2 == 0 && (b % 2 == 0 || a > 0)) cout << "YES\n";
+    else cout << "NO\n";
 }
 
 int32_t main(){
