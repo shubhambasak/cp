@@ -56,7 +56,8 @@ ostream &operator<<(ostream &cout,const vector<typC> &a){
 void solve() {
     int n;
     cin >> n;
-    for(int i = n; i >= 1; i--) cout << i << " ";
+    cout << n << " ";
+    for(int i = 1; i < n; i++) cout << i << " ";
     cout << "\n";
 }
 
